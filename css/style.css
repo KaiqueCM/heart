@@ -1,0 +1,23 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background: #000;
+}
+
+#heart {
+    position: absolute;
+    width: 90vmin;
+    height: 90vmin;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    will-change: transform;
+}
+
+.dot {
+    position: absolute;
+    border-radius: 50%;
+    background: #ff4d8d;
+    box-shadow: 0 0 6px rgba(255, 77, 141, 0.8);
+    transform: translate(-50%, -50%);
+}
